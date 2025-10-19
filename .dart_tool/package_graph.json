@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "tp_gestion_compte"
+  ],
+  "packages": [
+    {
+      "name": "tp_gestion_compte",
+      "version": "1.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}

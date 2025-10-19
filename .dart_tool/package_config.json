@@ -1,0 +1,14 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "tp_gestion_compte",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.9.4",
+  "pubCache": "file:///C:/Users/Group%20Laptops/AppData/Local/Pub/Cache"
+}
